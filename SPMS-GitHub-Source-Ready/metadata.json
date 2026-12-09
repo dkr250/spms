@@ -1,6 +1,0 @@
-{
-  "name": "SPMS — Silverstar Project Management System",
-  "description": "Integrated construction management system uniting Admin, Engineer, and Supervisor portals with live site progress, daily reporting, weekly snapshots, and workforce tracking.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
